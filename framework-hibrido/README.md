@@ -1,6 +1,6 @@
-# 🧪 FRAMEWORK HÍBRIDO - JASMINE EXTENDIDO
+## FRAMEWORK HÍBRIDO
 
-## 🎯 SEPARACIÓN EXPLÍCITA DE CAPAS
+##   SEPARACIÓN EXPLÍCITA DE CAPAS
 
 | Componente | Origen | Función | ¿Nuestro Aporte? |
 |------------|--------|---------|------------------|
@@ -10,9 +10,9 @@
 | **Integration Tester** | **Extensión propia** | Pruebas de integración automática entre módulos | **SÍ - 100% nuestro** |
 | **Metrics Exporter** | **Extensión propia** | Exportación de métricas a dashboard y CI/CD | **SÍ - 100% nuestro** |
 
-## 🧠 JUSTIFICACIÓN TÉCNICA
+##   JUSTIFICACIÓN 
 
-> **"Jasmine fue extendido en lugar de ser reemplazado para demostrar cómo un framework base puede evolucionar hacia un sistema avanzado sin perder simplicidad ni control."**
+> **Jasmine fue extendido en lugar de ser reemplazado para demostrar cómo un framework base puede evolucionar hacia un sistema avanzado sin perder simplicidad ni control.**
 
 ### Arquitectura de Extensión (Composición > Herencia)
 ```javascript
