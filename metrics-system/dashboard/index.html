@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Métricas de Testing Avanzado</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3.0.0/build/global/luxon.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Dashboard de Métricas de Testing</h1>
+            <p class="subtitle">Sistema avanzado de monitoreo de calidad de pruebas</p>
+            <div class="header-info">
+                <span id="last-update">Última actualización: --</span>
+                <button id="refresh-btn">🔄 Actualizar</button>
+            </div>
+        </header>
+
+        <div class="summary-cards">
+            <div class="card">
+                <h3>🎯 Complejidad Ciclomática</h3>
+                <div class="metric-value" id="avg-complexity">--</div>
+                <div class="metric-label">Promedio</div>
+                <div class="metric-detail" id="complexity-distribution">Cargando...</div>
+            </div>
+            
+            <div class="card">
+                <h3>🎭 Pruebas Inestables</h3>
+                <div class="metric-value" id="flaky-count">--</div>
+                <div class="metric-label">Total detectadas</div>
+                <div class="metric-detail" id="flaky-rate">Cargando...</div>
+            </div>
+            
+            <div class="card">
+                <h3>⏱️ Tiempo de Ejecución</h3>
+                <div class="metric-value" id="avg-duration">--</div>
+                <div class="metric-label">Promedio (ms)</div>
+                <div class="metric-detail" id="slowest-test">Cargando...</div>
+            </div>
+            
+            <div class="card">
+                <h3>🔗 Cobertura vs Defectos</h3>
+                <div class="metric-value" id="coverage-rate">--</div>
+                <div class="metric-label">Cobertura promedio</div>
+                <div class="metric-detail" id="defect-density">Cargando...</div>
+            </div>
+        </div>
+
+        <div class="charts-section">
+            <div class="chart-container">
+                <h3>📈 Distribución de Complejidad Ciclomática</h3>
+                <canvas id="complexity-chart"></canvas>
+            </div>
+            
+            <div class="chart-container">
+                <h3>📊 Tendencias de Tiempo de Ejecución</h3>
+                <canvas id="execution-trend-chart"></canvas>
+            </div>
+            
+            <div class="chart-container full-width">
+                <h3>🔍 Detalle de Pruebas Inestables</h3>
+                <div class="table-container">
+                    <table id="flaky-tests-table">
+                        <thead>
+                            <tr>
+                                <th>Prueba</th>
+                                <th>Tasa de Paso</th>
+                                <th>Tasa de Fallo</th>
+                                <th>Score Inestabilidad</th>
+                                <th>Duración Promedio</th>
+                                <th>Confianza</th>
+                            </tr>
+                        </thead>
+                        <tbody id="flaky-tests-body">
+                            <!-- Datos cargados por JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="chart-container">
+                <h3>🎯 Correlación Cobertura-Defectos</h3>
+                <canvas id="coverage-defect-chart"></canvas>
+            </div>
+            
+            <div class="chart-container">
+                <h3>📋 Métricas por Módulo</h3>
+                <canvas id="module-metrics-chart"></canvas>
+            </div>
+        </div>
+
+        <div class="insights-section">
+            <h2>💡 Insights y Recomendaciones</h2>
+            <div class="insights-container" id="insights-list">
+                <!-- Insights cargados por JavaScript -->
+            </div>
+        </div>
+
+        <footer>
+            <p>Sistema de Métricas de Testing Avanzado - Evaluación de Testing 2025</p>
+            <p>Desarrollado por Josué Gallo | Última actualización: <span id="current-date"></span></p>
+        </footer>
+    </div>
+
+    <script src="dashboard.js"></script>
+    <script>
+        // Establecer fecha actual
+        document.getElementById('current-date').textContent = 
+            new Date().toLocaleDateString('es-ES', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+    </script>
+</body>
+</html>

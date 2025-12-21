@@ -1,0 +1,26 @@
+{
+  "name": "binary-search-extended",
+  "version": "1.0.0",
+  "description": "Implementación extendida de búsqueda binaria con testing avanzado",
+  "main": "binary-search.js",
+  "scripts": {
+    "test": "node property-testing.js && node mutation-testing.js && node contract-testing.js",
+    "property": "node property-testing.js",
+    "mutation": "node mutation-testing.js",
+    "contract": "node contract-testing.js"
+  },
+  "keywords": [
+    "binary-search",
+    "property-testing",
+    "mutation-testing",
+    "contract-testing"
+  ],
+  "author": "Josué Gallo",
+  "license": "MIT",
+  "dependencies": {
+    "fast-check": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

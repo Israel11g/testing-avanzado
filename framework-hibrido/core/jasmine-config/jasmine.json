@@ -1,0 +1,21 @@
+{
+  "spec_dir": "spec",
+  "spec_files": [
+    "**/*[sS]pec.js"
+  ],
+  "helpers": [
+    "helpers/**/*.js"
+  ],
+  "stopSpecOnExpectationFailure": false,
+  "random": true,
+  "verbose": true,
+  "reporters": [
+    {
+      "name": "jasmine-console-reporter",
+      "options": {
+        "colors": true,
+        "cleanStack": true
+      }
+    }
+  ]
+}

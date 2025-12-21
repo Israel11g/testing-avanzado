@@ -1,0 +1,22 @@
+{
+  "name": "metrics-system",
+  "version": "1.0.0",
+  "description": "Sistema avanzado de métricas de calidad de testing",
+  "main": "advanced-metrics.js",
+  "scripts": {
+    "start": "node advanced-metrics.js",
+    "dashboard": "start dashboard/index.html",
+    "test": "echo \"Ejecuta dashboard/index.html en tu navegador\""
+  },
+  "keywords": [
+    "metrics",
+    "testing",
+    "quality",
+    "dashboard"
+  ],
+  "author": "Josué Gallo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

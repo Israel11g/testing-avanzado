@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+.nyc_output/
+__pycache__/
+*.pyc
+.env
+reports/
+models/

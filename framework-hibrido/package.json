@@ -1,0 +1,45 @@
+{
+  "name": "framework-hibrido",
+  "version": "1.0.0",
+  "description": "Framework de testing híbrido que extiende Jasmine con funcionalidades avanzadas",
+  "main": "index.js",
+  "scripts": {
+    "test": "jasmine",
+    "test:jasmine-only": "jasmine --config=core/jasmine-config/jasmine.json",
+    "test:with-extensions": "node demos/unified-demo.js",
+    "coverage": "nyc jasmine",
+    "mutation": "stryker run"
+  },
+  "keywords": [
+    "testing",
+    "jasmine",
+    "extensions",
+    "hybrid-framework"
+  ],
+  "author": "Josué Gallo",
+  "license": "MIT",
+  "dependencies": {
+    "jasmine": "^4.0.0"
+  },
+  "devDependencies": {
+    "@stryker-mutator/core": "^6.0.0",
+    "@stryker-mutator/jasmine-runner": "^6.0.0",
+    "fast-check": "^3.0.0",
+    "nyc": "^15.0.0",
+    "sinon": "^14.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Israel11g/testing-avanzado"
+  },
+  "contributors": [
+    {
+      "name": "Josué Gallo",
+      "email": "josuegallo299@gmail.com",
+      "contribution": "Desarrollo de extensiones avanzadas sobre Jasmine"
+    }
+  ]
+}
