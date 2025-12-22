@@ -34,4 +34,4 @@ if (require.main === module) {
     console.log('Array:', arr);
     console.log('Buscar 7:', binarySearch(arr, 7)); // 3
     console.log('Buscar 2:', binarySearch(arr, 2)); // -1
-    
+}

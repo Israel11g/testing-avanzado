@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte Consolidado - Pipeline de Testing</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .header { background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%); color: white; padding: 30px; border-radius: 5px; margin-bottom: 20px; }
+        .step { background: white; padding: 20px; border-radius: 5px; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .step-success { border-left: 5px solid #28a745; }
+        .step-failed { border-left: 5px solid #dc3545; }
+        .metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+        .metric-card { background: white; padding: 15px; border-radius: 5px; text-align: center; }
+        .timestamp { color: #666; font-size: 0.9em; }
+        .btn { display: inline-block; padding: 8px 15px; background: #007bff; color: white; text-decoration: none; border-radius: 3px; margin: 5px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>📊 Reporte Consolidado - Pipeline de Testing</h1>
+        <p class="timestamp">Generado: 2025-12-21 00:17:45</p>
+        <p>Directorio: C:\testing-avanzado\pipeline\pipeline-reports\20251221_001734</p>
+    </div>
+    
+    <div class="metrics-grid">
+        <div class="metric-card">
+            <h3>🧪 Tests Unitarios</h3>
+            <div style="font-size: 2em; color: #28a745;">✅</div>
+        </div>
+        
+        <div class="metric-card">
+            <h3>🧬 Mutation Tests</h3>
+            <div style="font-size: 2em; color: #ffc107;">⚠️</div>
+        </div>
+        
+        <div class="metric-card">
+            <h3>🎯 Combinatorial</h3>
+            <div style="font-size: 2em; color: #17a2b8;">⚠️</div>
+        </div>
+        
+        <div class="metric-card">
+            <h3>📊 Métricas</h3>
+            <div style="font-size: 2em; color: #6610f2;">⚠️</div>
+        </div>
+    </div>
+    
+    <h2>📋 Pasos Ejecutados</h2>
+    
+    <div class='step step-success'><h3>🔍 Análisis Estático</h3><p>Completado exitosamente</p><a href='eslint.log' class='btn'>Ver logs</a></div>
+    
+    <div class='step step-success'><h3>🧪 Pruebas Unitarias</h3><p>Completado exitosamente</p><a href='coverage/index.html' class='btn'>Ver cobertura</a></div>
+    
+    <div class='step step-success'><h3>🧬 Pruebas de Mutación</h3><p>Completado exitosamente</p><a href='mutation/mutation.html' class='btn'>Ver reporte</a></div>
+    
+    <h2>📁 Archivos Generados</h2>
+    <ul>
+        <li><a href='jasmine-tests.log'>jasmine-tests.log</a> (1.62 KB)</li> <li><a href='pipeline.log'>pipeline.log</a> (2.41 KB)</li> <li><a href='security-audit.log'>security-audit.log</a> (1.38 KB)</li>
+    </ul>
+    
+    <h2>🎯 Recomendaciones</h2>
+    <div class="step">
+        <ul>
+            <li>Revisar reportes de cobertura y mejorar si es necesario</li>
+            <li>Verificar pruebas de mutación para identificar tests débiles</li>
+            <li>Analizar métricas de complejidad para refactorizar código complejo</li>
+            <li>Revisar resultados del estudio comparativo para optimizar estrategias</li>
+        </ul>
+    </div>
+    
+    <div style="margin-top: 30px; padding: 15px; background: #e9ecef; border-radius: 5px;">
+        <p><strong>🎓 Proyecto de Testing Avanzado</strong></p>
+        <p>Pipeline ejecutado localmente. Para ejecutar en CI/CD, ver el archivo .github/workflows/testing-pipeline.yml</p>
+    </div>
+</body>
+</html>

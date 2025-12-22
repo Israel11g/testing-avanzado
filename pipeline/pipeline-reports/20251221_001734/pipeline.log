@@ -1,0 +1,43 @@
+[2025-12-21 00:17:38] [INFO] ?? INICIANDO PIPELINE DE TESTING AVANZADO
+[2025-12-21 00:17:38] [INFO] ==========================================
+[2025-12-21 00:17:38] [INFO] Verificando requisitos previos...
+[2025-12-21 00:17:38] [SUCCESS]    ? Git
+[2025-12-21 00:17:38] [SUCCESS]    ? Node.js
+[2025-12-21 00:17:38] [SUCCESS]    ? Python
+[2025-12-21 00:17:38] [WARN]    ? Java (para SonarQube) no encontrado
+[2025-12-21 00:17:39] [SUCCESS]    ? npm
+[2025-12-21 00:17:39] [WARN] Herramientas faltantes: Java (para SonarQube)
+[2025-12-21 00:17:39] [WARN] Algunos pasos del pipeline podrían fallar
+[2025-12-21 00:17:39] [INFO] Iniciando paso: Static Analysis
+[2025-12-21 00:17:39] [INFO] ?? EJECUTANDO ANÁLISIS ESTÁTICO
+[2025-12-21 00:17:39] [INFO]    Auditoría de seguridad npm...
+[2025-12-21 00:17:41] [INFO]    Análisis de complejidad...
+[2025-12-21 00:17:41] [SUCCESS] ? Static Analysis completado en 2,55s
+[2025-12-21 00:17:41] [INFO] Iniciando paso: Unit Tests
+[2025-12-21 00:17:41] [INFO] ?? EJECUTANDO PRUEBAS UNITARIAS
+[2025-12-21 00:17:41] [INFO]    Ejecutando Jasmine tests...
+[2025-12-21 00:17:42] [INFO]    Generando reporte de cobertura...
+[2025-12-21 00:17:45] [SUCCESS] ? Unit Tests completado en 3,35s
+[2025-12-21 00:17:45] [INFO] Iniciando paso: Mutation Tests
+[2025-12-21 00:17:45] [INFO] ?? EJECUTANDO PRUEBAS DE MUTACIÓN
+[2025-12-21 00:17:45] [WARN]    ?? Stryker no instalado, omitiendo pruebas de mutación
+[2025-12-21 00:17:45] [SUCCESS] ? Mutation Tests completado en 0,00s
+[2025-12-21 00:17:45] [INFO] Iniciando paso: Combinatorial Testing
+[2025-12-21 00:17:45] [INFO] ?? EJECUTANDO PRUEBAS COMBINATORIAS
+[2025-12-21 00:17:45] [SUCCESS] ? Combinatorial Testing completado en 0,00s
+[2025-12-21 00:17:45] [INFO] Iniciando paso: Metrics Analysis
+[2025-12-21 00:17:45] [INFO] ?? EJECUTANDO ANÁLISIS DE MÉTRICAS
+[2025-12-21 00:17:45] [SUCCESS] ? Metrics Analysis completado en 0,00s
+[2025-12-21 00:17:45] [INFO] Iniciando paso: Predictive Model
+[2025-12-21 00:17:45] [INFO] ?? EJECUTANDO MODELO PREDICTIVO
+[2025-12-21 00:17:45] [SUCCESS] ? Predictive Model completado en 0,00s
+[2025-12-21 00:17:45] [INFO] Iniciando paso: Comparative Study
+[2025-12-21 00:17:45] [INFO] ?? EJECUTANDO ESTUDIO COMPARATIVO
+[2025-12-21 00:17:45] [SUCCESS] ? Comparative Study completado en 0,00s
+[2025-12-21 00:17:45] [INFO] Iniciando paso: Generate Consolidated Report
+[2025-12-21 00:17:45] [INFO] ?? GENERANDO REPORTE CONSOLIDADO
+[2025-12-21 00:17:45] [SUCCESS] Reporte consolidado generado: C:\testing-avanzado\pipeline\pipeline-reports\20251221_001734\consolidated-report.html
+[2025-12-21 00:17:45] [SUCCESS] ? Generate Consolidated Report completado en 0,02s
+[2025-12-21 00:17:45] [INFO] ==========================================
+[2025-12-21 00:17:45] [SUCCESS] ? PIPELINE COMPLETADO EXITOSAMENTE
+[2025-12-21 00:17:45] [INFO] ?? Reportes disponibles en: C:\testing-avanzado\pipeline\pipeline-reports\20251221_001734
