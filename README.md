@@ -11,7 +11,6 @@
 
 - [Descripción del Proyecto](#-descripción-del-proyecto)
 - [Objetivos](#-objetivos)
-- [Arquitectura del Sistema](#️-arquitectura-del-sistema)
 - [Módulos del Sistema](#-módulos-del-sistema)
 - [Instalación y Configuración](#-instalación-y-configuración)
 - [Resultados y Hallazgos](#-resultados-y-hallazgos)
