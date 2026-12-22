@@ -88,27 +88,32 @@ const mutations = {
     },
     
     // Mutación 2: Error en cálculo del mid
-    binarySearchWrongMid: function(arr, target) {
-        let left = 0;
-        let right = arr.length - 1;
-        
-        while (left <= right) {
-            const mid = Math.floor((left + right) / 3); // ERROR: Debería ser /2
-            
-            if (arr[mid] === target) {
-                return mid;
-            }
-            
-            if (arr[mid] < target) {
-                left = mid + 1;
-            } else {
-                right = mid - 1;
-            }
+binarySearchWrongMid: function(arr, target) {
+    let left = 0;
+    let right = arr.length - 1;
+    let iterations = 0;
+    const maxIterations = arr.length + 1;
+
+    while (left <= right) {
+        if (++iterations > maxIterations) {
+            return Symbol.for('NON_TERMINATING');
         }
-        
-        return -1;
-    },
-    
+
+        const mid = Math.floor((left + right) / 3);
+
+        if (arr[mid] === target) {
+            return mid;
+        }
+
+        if (arr[mid] < target) {
+            left = mid + 1;
+        } else {
+            right = mid - 1;
+        }
+    }
+
+    return -1;
+},
     // Mutación 3: Error en actualización de left
     binarySearchWrongLeft: function(arr, target) {
         let left = 0;
